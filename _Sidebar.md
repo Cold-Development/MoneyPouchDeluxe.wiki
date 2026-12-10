@@ -1,5 +1,7 @@
 ### [🏠 Home](Home)
 
+**[🆕 Recent Changes (2.1.2)](Recent-Changes)**
+
 **Getting started**
 * [Installation](Installation)
 * [Creating a Pouch](Creating-a-Pouch)

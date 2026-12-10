@@ -23,6 +23,8 @@
 
 ---
 
+> 🆕 **New in 2.1.2:** sounds for each pouch, volume and pitch, and a new set of default pouches. See [Recent Changes](Recent-Changes).
+
 ## Start here
 
 New to the plugin? Read these in order:
